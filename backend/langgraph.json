@@ -1,0 +1,10 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "medical_multi_agent": {
+      "path": "./app/graph.py:graph",
+      "description": "Système multi-agents médical avec Human-In-The-Loop (patient + médecin)"
+    }
+  },
+  "env": "./.env"
+}

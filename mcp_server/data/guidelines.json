@@ -1,0 +1,51 @@
+[
+  {
+    "id": "resp-001",
+    "title": "Syndrome respiratoire aigu bénin",
+    "category": "Respiratoire",
+    "keywords": "toux rhume nez gorge fièvre légère",
+    "content": "En cas de symptômes respiratoires bénins sans signe de gravité : repos, hydratation, surveillance. Consulter si fièvre > 38.5°C persistante, dyspnée ou aggravation après 48-72h."
+  },
+  {
+    "id": "resp-002",
+    "title": "Signes d'alerte respiratoires",
+    "category": "Respiratoire",
+    "keywords": "dyspnée essoufflement douleur thoracique fièvre élevée",
+    "content": "Consultation urgente recommandée en cas de : difficultés respiratoires, douleur thoracique, fièvre élevée persistante, confusion, lèvres bleutées, ou incapacité à s'alimenter/hydrater."
+  },
+  {
+    "id": "gen-001",
+    "title": "Recommandations générales de surveillance",
+    "category": "Général",
+    "keywords": "surveillance repos hydratation aggravation",
+    "content": "Surveiller l'évolution des symptômes sur 24 à 48 heures. Maintenir une hydratation suffisante et un repos adapté. Consulter un professionnel de santé en cas d'aggravation ou de signes d'alerte."
+  },
+  {
+    "id": "gen-002",
+    "title": "Cas bénin sans signe d'alerte",
+    "category": "Général",
+    "keywords": "bénin léger autolimité",
+    "content": "Pour les situations apparemment bénignes sans signe d'alerte : mesures de confort, surveillance active, et réévaluation si persistance au-delà de 48-72 heures."
+  },
+  {
+    "id": "pain-001",
+    "title": "Douleur légère à modérée",
+    "category": "Douleur",
+    "keywords": "douleur mal de tête courbatures",
+    "content": "Pour une douleur légère à modérée sans signe neurologique : repos, hydratation. Consulter si douleur intense, soudaine, ou accompagnée de fièvre, raideur de nuque, vomissements."
+  },
+  {
+    "id": "gi-001",
+    "title": "Troubles digestifs bénins",
+    "category": "Digestif",
+    "keywords": "nausée vomissement diarrhée estomac",
+    "content": "En cas de troubles digestifs bénins : hydratation par petites quantités, alimentation légère progressive. Consulter si vomissements incoercibles, sang dans les selles, déshydratation ou fièvre élevée."
+  },
+  {
+    "id": "redflag-001",
+    "title": "Red flags généraux",
+    "category": "Urgence",
+    "keywords": "urgence red flag gravité",
+    "content": "Signes d'alerte nécessitant une consultation rapide : détresse respiratoire, douleur thoracique, altération de la conscience, fièvre > 39°C chez l'adulte, déshydratation sévère, saignement abondant."
+  }
+]
